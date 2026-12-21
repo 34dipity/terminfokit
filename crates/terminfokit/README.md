@@ -38,6 +38,13 @@ assert!(!demo.bytes().is_empty());
 # Ok::<(), Box<dyn std::error::Error>>(())
 ```
 
+## Contact
+
+Report bugs and request features in [GitHub Issues](https://github.com/P4suta/terminfokit/issues).
+Ask usage questions in [GitHub Discussions](https://github.com/P4suta/terminfokit/discussions).
+For general questions, private inquiries, or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
+Follow the [security policy](https://github.com/P4suta/terminfokit/blob/main/SECURITY.md) to report a vulnerability.
+
 ## License
 
 [MIT](https://github.com/P4suta/terminfokit/blob/main/LICENSE-MIT) OR [Apache-2.0](https://github.com/P4suta/terminfokit/blob/main/LICENSE-APACHE).
