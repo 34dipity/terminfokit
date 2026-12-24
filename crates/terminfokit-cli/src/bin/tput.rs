@@ -672,6 +672,12 @@ fn configure_terminal_mode(_entry: &Entry, _reset: bool) -> io::Result<bool> {
     Ok(false)
 }
 
+fn untyped_param(value: &str) -> Param<'_> {
+    value
+        .parse()
+        .map_or(Param::Bytes(value.as_bytes()), Param::Number)
+}
+
 fn emit(
     capability: &[u8],
     operands: &[String],
@@ -694,11 +700,7 @@ fn emit(
                     return 4;
                 }
             },
-            None => params.push(
-                value
-                    .parse::<i64>()
-                    .map_or_else(|_| Param::Bytes(value.as_bytes()), Param::Number),
-            ),
+            None => params.push(untyped_param(value)),
         }
     }
     let expanded = if operands.is_empty() {
@@ -831,6 +833,13 @@ mod tests {
             assert_eq!(status, 0);
             assert_eq!(backend.reset, Some(reset));
         }
+    }
+
+    #[test]
+    fn an_operand_without_a_type_is_a_number_when_it_parses() {
+        assert_eq!(untyped_param("-12"), Param::Number(-12));
+        assert_eq!(untyped_param("12px"), Param::Bytes(b"12px"));
+        assert_eq!(untyped_param(""), Param::Bytes(b""));
     }
 
     #[test]
