@@ -56,4 +56,4 @@ The ncurses capability metadata also carries X11 terms, so library consumers nee
 See [LICENSE-NCURSES](../crates/terminfokit/LICENSE-NCURSES) for the preserved notice.
 
 See [CONTRIBUTING.md](../CONTRIBUTING.md) to contribute.
-Report vulnerabilities through [private vulnerability reporting](https://github.com/P4suta/terminfokit/security/advisories/new).
+Report vulnerabilities through [private vulnerability reporting](https://github.com/34dipity/terminfokit/security/advisories/new).
