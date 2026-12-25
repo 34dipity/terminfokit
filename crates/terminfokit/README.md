@@ -22,7 +22,7 @@ cargo install terminfokit-cli --locked
 terminfokit --help
 ```
 
-See the [usage guide](https://github.com/P4suta/terminfokit/blob/main/docs/usage.md) for database setup, compatibility, and command details.
+See the [usage guide](https://github.com/34dipity/terminfokit/blob/main/docs/usage.md) for database setup, compatibility, and command details.
 
 ## Library
 
@@ -40,12 +40,12 @@ assert!(!demo.bytes().is_empty());
 
 ## Contact
 
-Report bugs and request features in [GitHub Issues](https://github.com/P4suta/terminfokit/issues).
-Ask usage questions in [GitHub Discussions](https://github.com/P4suta/terminfokit/discussions).
+Report bugs and request features in [GitHub Issues](https://github.com/34dipity/terminfokit/issues).
+Ask usage questions in [GitHub Discussions](https://github.com/34dipity/terminfokit/discussions).
 For general questions, private inquiries, or questions about more than one project, email [hi@yasunobu.dev](mailto:hi@yasunobu.dev).
-Follow the [security policy](https://github.com/P4suta/terminfokit/blob/main/SECURITY.md) to report a vulnerability.
+Follow the [security policy](https://github.com/34dipity/terminfokit/blob/main/SECURITY.md) to report a vulnerability.
 
 ## License
 
-[MIT](https://github.com/P4suta/terminfokit/blob/main/LICENSE-MIT) OR [Apache-2.0](https://github.com/P4suta/terminfokit/blob/main/LICENSE-APACHE).
-The library also includes ncurses metadata under [X11](https://github.com/P4suta/terminfokit/blob/main/crates/terminfokit/LICENSE-NCURSES), with the expression `(MIT OR Apache-2.0) AND X11`.
+[MIT](https://github.com/34dipity/terminfokit/blob/main/LICENSE-MIT) OR [Apache-2.0](https://github.com/34dipity/terminfokit/blob/main/LICENSE-APACHE).
+The library also includes ncurses metadata under [X11](https://github.com/34dipity/terminfokit/blob/main/crates/terminfokit/LICENSE-NCURSES), with the expression `(MIT OR Apache-2.0) AND X11`.
